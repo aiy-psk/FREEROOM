@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ROOM_AVAILBILITY_WEBAPP</title>
+  <link rel="stylesheet" href="static/style.css">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>ROOM_AVAILBILITY_WEBAPP</h1>
+
+    <div class="controls">
+      <select id="day">
+        <option value="Monday">MONDAY</option>
+        <option value="Tuesday">TUESDAY</option>
+        <option value="Wednesday">WEDNESDAY</option>
+        <option value="Thursday">THURSDAY</option>
+        <option value="Friday">FRIDAY</option>
+      </select>
+
+      <select id="period">
+        <option value="1">PERIOD 1</option>
+        <option value="2">PERIOD 2</option>
+        <option value="3">PERIOD 3</option>
+        <option value="4">PERIOD 4</option>
+        <option value="5">PERIOD 5</option>
+      </select>
+
+      <button id="searchBtn"><SEARCH></SEArch>SEARCH</button>
+      <button id="toggleFree">FREEROOM</button>
+    </div>
+
+    <div id="summary"></div>
+    <div id="roomsGrid" class="grid"></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,139 @@
+body {
+  font-family: sans-serif;
+  background: #f7fafc;
+  padding: 20px;
+}
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 800px;
+  margin: auto;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+.room {
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: bold;
+}
+.busy {
+  background: #fecaca;
+  color: #991b1b;
+}
+.free {
+  background: #bbf7d0;
+  color: #166534;
+}
+
+
+/* สไตล์พื้นฐาน */
+body {
+  font-family: "Prompt", sans-serif;
+  background-color: #f8f8f8;
+  color: #222;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* หัวข้อ */
+h1 {
+  background: #ffb347;
+  color: white;
+  padding: 15px;
+  margin: 0;
+}
+
+/* กล่องค้นหา */
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px;
+  background: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.controls input,
+.controls button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.controls button {
+  background-color: #ffb347;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.controls button:hover {
+  background-color: #ffa726;
+}
+
+/* สรุป */
+#summary {
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* กริดห้อง */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 10px;
+  padding: 15px;
+}
+
+/* กล่องห้อง */
+.room {
+  border-radius: 10px;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  transition: transform 0.2s ease;
+}
+
+.room:hover {
+  transform: scale(1.05);
+}
+
+.free {
+  background-color: #b2f2bb;
+}
+
+.busy {
+  background-color: #ffa8a8;
+}
+
+/* ✅ ปรับหน้าจอเล็ก (มือถือ) */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 20px;
+    padding: 10px;
+  }
+
+  .controls {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .controls input,
+  .controls button {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .room {
+    font-size: 16px;
+    padding: 15px;
+  }
+}
